@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 
 <html lang="en">
@@ -18,1083 +16,259 @@
 
 :root {
 
-    --green: #087443;
+--green:#087443;
 
-    --dark-green: #04552f;
+--dark-green:#04552f;
 
-    --light-green: #eef8f2;
+--light-green:#eef8f2;
 
-    --white: #ffffff;
+--white:#ffffff;
 
-    --dark: #17231d;
+--dark:#17231d;
 
-    --grey: #647168;
+--grey:#647168;
 
-    --border: #e3ebe5;
+--border:#e3ebe5;
 
-    --shadow: 0 12px 35px rgba(0,0,0,0.09);
-
-}
-
-* {
-
-    box-sizing: border-box;
-
-    margin: 0;
-
-    padding: 0;
+--shadow:0 12px 35px rgba(0,0,0,0.09);
 
 }
 
-html {
+*{box-sizing:border-box;margin:0;padding:0}
 
-    scroll-behavior: smooth;
+html{scroll-behavior:smooth;scroll-padding-top:120px}
 
-    scroll-padding-top: 120px;
+body{font-family:Arial,Helvetica,sans-serif;color:var(--dark);line-height:1.6;background:var(--white)}
 
-}
+a{text-decoration:none;color:inherit}
 
-body {
+img{max-width:100%;display:block}
 
-    font-family: Arial, Helvetica, sans-serif;
+.container{width:min(1160px,92%);margin:auto}
 
-    color: var(--dark);
+.section{padding:85px 0}
 
-    line-height: 1.6;
+.section-heading{text-align:center;max-width:700px;margin:0 auto 45px}
 
-    background: var(--white);
+.section-heading span{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:13px}
 
-}
+.section-heading h2{font-size:clamp(30px,4vw,42px);line-height:1.2;margin:10px 0 15px}
 
-a {
-
-    text-decoration: none;
-
-    color: inherit;
-
-}
-
-img {
-
-    max-width: 100%;
-
-    display: block;
-
-}
-
-.container {
-
-    width: min(1160px, 92%);
-
-    margin: auto;
-
-}
-
-.section {
-
-    padding: 85px 0;
-
-}
-
-.section-heading {
-
-    text-align: center;
-
-    max-width: 700px;
-
-    margin: 0 auto 45px;
-
-}
-
-.section-heading span {
-
-    color: var(--green);
-
-    font-weight: 700;
-
-    text-transform: uppercase;
-
-    letter-spacing: 2px;
-
-    font-size: 13px;
-
-}
-
-.section-heading h2 {
-
-    font-size: clamp(30px, 4vw, 42px);
-
-    line-height: 1.2;
-
-    margin: 10px 0 15px;
-
-}
-
-.section-heading p {
-
-    color: var(--grey);
-
-    font-size: 16px;
-
-}
+.section-heading p{color:var(--grey);font-size:16px}
 
 /* HEADER */
 
-header {
+header{background:var(--white);position:sticky;top:0;z-index:1000;box-shadow:0 3px 15px rgba(0,0,0,0.07)}
 
-    background: var(--white);
+.header-inner{min-height:145px;display:flex;align-items:center;justify-content:space-between;gap:25px}
 
-    position: sticky;
+.logo{width:285px;height:135px;object-fit:contain;flex-shrink:0}
 
-    top: 0;
+nav{display:flex;align-items:center;gap:27px}
 
-    z-index: 1000;
+nav a{font-weight:700;font-size:14px;transition:0.2s}
 
-    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+nav a:hover{color:var(--green)}
 
-}
+.nav-call{background:var(--green);color:white;padding:13px 19px;border-radius:6px}
 
-.header-inner {
+.nav-call:hover{background:var(--dark-green);color:white}
 
-    min-height: 145px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    gap: 25px;
-
-}
-
-.logo {
-
-    width: 285px;
-
-    height: 135px;
-
-    object-fit: contain;
-
-    flex-shrink: 0;
-
-}
-
-nav {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 27px;
-
-}
-
-nav a {
-
-    font-weight: 700;
-
-    font-size: 14px;
-
-    transition: 0.2s;
-
-}
-
-nav a:hover {
-
-    color: var(--green);
-
-}
-
-.nav-call {
-
-    background: var(--green);
-
-    color: white;
-
-    padding: 13px 19px;
-
-    border-radius: 6px;
-
-}
-
-.nav-call:hover {
-
-    background: var(--dark-green);
-
-    color: white;
-
-}
-
-.menu-toggle {
-
-    display: none;
-
-    border: 0;
-
-    background: var(--green);
-
-    color: white;
-
-    padding: 11px 15px;
-
-    border-radius: 5px;
-
-    font-size: 22px;
-
-    cursor: pointer;
-
-}
+.menu-toggle{display:none;border:0;background:var(--green);color:white;padding:11px 15px;border-radius:5px;font-size:22px;cursor:pointer}
 
 /* HERO */
 
-.hero {
+.hero{min-height:610px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,0.78),rgba(0,0,0,0.35)),url("IMG_0740.jpeg") center 48%/cover no-repeat;color:white}
 
-    min-height: 610px;
+.hero-content{max-width:720px;padding:90px 0}
 
-    display: flex;
+.hero-label{display:inline-block;background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.4);padding:8px 15px;border-radius:30px;font-size:13px;font-weight:700;letter-spacing:1px;margin-bottom:22px}
 
-    align-items: center;
+.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.08;margin-bottom:22px}
 
-    background:
+.hero h1 strong{color:#8ee0ae}
 
-        linear-gradient(90deg, rgba(0,0,0,0.78), rgba(0,0,0,0.35)),
+.hero p{font-size:19px;max-width:600px;color:rgba(255,255,255,0.93);margin-bottom:30px}
 
-        url("IMG_0740.jpeg") center 48% / cover no-repeat;
+.hero-buttons{display:flex;flex-wrap:wrap;gap:14px}
 
-    color: white;
+.button{display:inline-block;padding:15px 24px;border-radius:6px;font-weight:700;transition:0.2s}
 
-}
+.button-primary{background:var(--green);color:white}
 
-.hero-content {
+.button-primary:hover{background:var(--dark-green);transform:translateY(-2px)}
 
-    max-width: 720px;
+.button-outline{border:2px solid white;color:white}
 
-    padding: 90px 0;
-
-}
-
-.hero-label {
-
-    display: inline-block;
-
-    background: rgba(255,255,255,0.16);
-
-    border: 1px solid rgba(255,255,255,0.4);
-
-    padding: 8px 15px;
-
-    border-radius: 30px;
-
-    font-size: 13px;
-
-    font-weight: 700;
-
-    letter-spacing: 1px;
-
-    margin-bottom: 22px;
-
-}
-
-.hero h1 {
-
-    font-size: clamp(38px, 6vw, 62px);
-
-    line-height: 1.08;
-
-    margin-bottom: 22px;
-
-}
-
-.hero h1 strong {
-
-    color: #8ee0ae;
-
-}
-
-.hero p {
-
-    font-size: 19px;
-
-    max-width: 600px;
-
-    color: rgba(255,255,255,0.93);
-
-    margin-bottom: 30px;
-
-}
-
-.hero-buttons {
-
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 14px;
-
-}
-
-.button {
-
-    display: inline-block;
-
-    padding: 15px 24px;
-
-    border-radius: 6px;
-
-    font-weight: 700;
-
-    transition: 0.2s;
-
-}
-
-.button-primary {
-
-    background: var(--green);
-
-    color: white;
-
-}
-
-.button-primary:hover {
-
-    background: var(--dark-green);
-
-    transform: translateY(-2px);
-
-}
-
-.button-outline {
-
-    border: 2px solid white;
-
-    color: white;
-
-}
-
-.button-outline:hover {
-
-    background: white;
-
-    color: var(--dark);
-
-}
+.button-outline:hover{background:white;color:var(--dark)}
 
 /* QUICK DETAILS */
 
-.quick-info {
+.quick-info{background:var(--dark-green);color:white;padding:24px 0}
 
-    background: var(--dark-green);
+.quick-info-inner{display:flex;justify-content:space-around;align-items:center;gap:20px;flex-wrap:wrap;text-align:center}
 
-    color: white;
+.quick-info strong{display:block;font-size:17px}
 
-    padding: 24px 0;
-
-}
-
-.quick-info-inner {
-
-    display: flex;
-
-    justify-content: space-around;
-
-    align-items: center;
-
-    gap: 20px;
-
-    flex-wrap: wrap;
-
-    text-align: center;
-
-}
-
-.quick-info strong {
-
-    display: block;
-
-    font-size: 17px;
-
-}
-
-.quick-info span {
-
-    color: rgba(255,255,255,0.8);
-
-    font-size: 13px;
-
-}
+.quick-info span{color:rgba(255,255,255,0.8);font-size:13px}
 
 /* SERVICES */
 
-.services-section {
+.services-section{background:#f8fbf9}
 
-    background: #f8fbf9;
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 
-}
+.service-card{background:white;padding:28px;border:1px solid var(--border);border-radius:10px;transition:0.25s}
 
-.services-grid {
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
 
-    display: grid;
+.service-icon{width:48px;height:48px;background:var(--light-green);color:var(--green);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:23px;margin-bottom:17px}
 
-    grid-template-columns: repeat(3, 1fr);
+.service-card h3{font-size:19px;margin-bottom:8px}
 
-    gap: 20px;
-
-}
-
-.service-card {
-
-    background: white;
-
-    padding: 28px;
-
-    border: 1px solid var(--border);
-
-    border-radius: 10px;
-
-    transition: 0.25s;
-
-}
-
-.service-card:hover {
-
-    transform: translateY(-5px);
-
-    box-shadow: var(--shadow);
-
-}
-
-.service-icon {
-
-    width: 48px;
-
-    height: 48px;
-
-    background: var(--light-green);
-
-    color: var(--green);
-
-    border-radius: 9px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    font-size: 23px;
-
-    margin-bottom: 17px;
-
-}
-
-.service-card h3 {
-
-    font-size: 19px;
-
-    margin-bottom: 8px;
-
-}
-
-.service-card p {
-
-    color: var(--grey);
-
-    font-size: 14px;
-
-}
+.service-card p{color:var(--grey);font-size:14px}
 
 /* ABOUT */
 
-.about-grid {
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
 
-    display: grid;
+.about-image{width:100%;height:460px;object-fit:cover;border-radius:12px;box-shadow:var(--shadow)}
 
-    grid-template-columns: 1fr 1fr;
+.about-text span{color:var(--green);text-transform:uppercase;letter-spacing:2px;font-weight:700;font-size:13px}
 
-    gap: 55px;
+.about-text h2{font-size:clamp(30px,4vw,42px);line-height:1.2;margin:12px 0 20px}
 
-    align-items: center;
+.about-text p{color:var(--grey);margin-bottom:16px}
 
-}
+.about-points{list-style:none;margin:22px 0 28px}
 
-.about-image {
+.about-points li{margin-bottom:10px;font-weight:700}
 
-    width: 100%;
-
-    height: 460px;
-
-    object-fit: cover;
-
-    border-radius: 12px;
-
-    box-shadow: var(--shadow);
-
-}
-
-.about-text span {
-
-    color: var(--green);
-
-    text-transform: uppercase;
-
-    letter-spacing: 2px;
-
-    font-weight: 700;
-
-    font-size: 13px;
-
-}
-
-.about-text h2 {
-
-    font-size: clamp(30px, 4vw, 42px);
-
-    line-height: 1.2;
-
-    margin: 12px 0 20px;
-
-}
-
-.about-text p {
-
-    color: var(--grey);
-
-    margin-bottom: 16px;
-
-}
-
-.about-points {
-
-    list-style: none;
-
-    margin: 22px 0 28px;
-
-}
-
-.about-points li {
-
-    margin-bottom: 10px;
-
-    font-weight: 700;
-
-}
-
-.about-points li::before {
-
-    content: "✓";
-
-    color: var(--green);
-
-    font-weight: 900;
-
-    margin-right: 10px;
-
-}
+.about-points li::before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
 
 /* GALLERY */
 
-.gallery-section {
+.gallery-section{background:#f8fbf9}
 
-    background: #f8fbf9;
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
 
-}
+.gallery-item{height:230px;overflow:hidden;border-radius:9px;background:#e9eee9;cursor:pointer}
 
-.gallery-grid {
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.35s}
 
-    display: grid;
+.gallery-item:hover img{transform:scale(1.06)}
 
-    grid-template-columns: repeat(4, 1fr);
-
-    gap: 15px;
-
-}
-
-.gallery-item {
-
-    height: 230px;
-
-    overflow: hidden;
-
-    border-radius: 9px;
-
-    background: #e9eee9;
-
-    cursor: pointer;
-
-}
-
-.gallery-item img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    transition: transform 0.35s;
-
-}
-
-.gallery-item:hover img {
-
-    transform: scale(1.06);
-
-}
-
-.gallery-note {
-
-    text-align: center;
-
-    color: var(--grey);
-
-    margin-top: 25px;
-
-    font-size: 14px;
-
-}
+.gallery-note{text-align:center;color:var(--grey);margin-top:25px;font-size:14px}
 
 /* CTA */
 
-.cta {
+.cta{background:linear-gradient(120deg,var(--dark-green),var(--green));color:white;text-align:center;padding:75px 20px}
 
-    background: linear-gradient(120deg, var(--dark-green), var(--green));
+.cta h2{font-size:clamp(30px,4vw,43px);margin-bottom:13px}
 
-    color: white;
+.cta p{color:rgba(255,255,255,0.9);font-size:17px;margin-bottom:25px}
 
-    text-align: center;
+.cta .button{background:white;color:var(--dark-green)}
 
-    padding: 75px 20px;
-
-}
-
-.cta h2 {
-
-    font-size: clamp(30px, 4vw, 43px);
-
-    margin-bottom: 13px;
-
-}
-
-.cta p {
-
-    color: rgba(255,255,255,0.9);
-
-    font-size: 17px;
-
-    margin-bottom: 25px;
-
-}
-
-.cta .button {
-
-    background: white;
-
-    color: var(--dark-green);
-
-}
-
-.cta .button:hover {
-
-    background: var(--light-green);
-
-}
+.cta .button:hover{background:var(--light-green)}
 
 /* CONTACT */
 
-.contact-grid {
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
 
-    display: grid;
+.contact-card{background:#f8fbf9;border:1px solid var(--border);padding:30px;border-radius:10px}
 
-    grid-template-columns: 1fr 1fr;
+.contact-card h3{font-size:22px;margin-bottom:18px}
 
-    gap: 35px;
+.contact-line{margin-bottom:18px}
 
-}
+.contact-line span{display:block;color:var(--grey);font-size:13px;margin-bottom:3px}
 
-.contact-card {
+.contact-line strong,.contact-line a{font-size:17px;font-weight:700;overflow-wrap:anywhere}
 
-    background: #f8fbf9;
+.contact-line a{color:var(--green)}
 
-    border: 1px solid var(--border);
-
-    padding: 30px;
-
-    border-radius: 10px;
-
-}
-
-.contact-card h3 {
-
-    font-size: 22px;
-
-    margin-bottom: 18px;
-
-}
-
-.contact-line {
-
-    margin-bottom: 18px;
-
-}
-
-.contact-line span {
-
-    display: block;
-
-    color: var(--grey);
-
-    font-size: 13px;
-
-    margin-bottom: 3px;
-
-}
-
-.contact-line strong,
-
-.contact-line a {
-
-    font-size: 17px;
-
-    font-weight: 700;
-
-    overflow-wrap: anywhere;
-
-}
-
-.contact-line a {
-
-    color: var(--green);
-
-}
-
-.contact-card p {
-
-    color: var(--grey);
-
-}
+.contact-card p{color:var(--grey)}
 
 /* FOOTER */
 
-footer {
+footer{background:#13231a;color:white;padding:38px 0 22px}
 
-    background: #13231a;
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
 
-    color: white;
+.footer-logo{width:190px;height:90px;object-fit:contain;background:white;border-radius:5px;padding:5px}
 
-    padding: 38px 0 22px;
+.footer-details p{color:rgba(255,255,255,0.75);font-size:14px;margin-top:5px}
 
-}
-
-.footer-inner {
-
-    display: flex;
-
-    justify-content: space-between;
-
-    align-items: center;
-
-    gap: 25px;
-
-    flex-wrap: wrap;
-
-}
-
-.footer-logo {
-
-    width: 190px;
-
-    height: 90px;
-
-    object-fit: contain;
-
-    background: white;
-
-    border-radius: 5px;
-
-    padding: 5px;
-
-}
-
-.footer-details p {
-
-    color: rgba(255,255,255,0.75);
-
-    font-size: 14px;
-
-    margin-top: 5px;
-
-}
-
-.footer-bottom {
-
-    border-top: 1px solid rgba(255,255,255,0.15);
-
-    margin-top: 28px;
-
-    padding-top: 18px;
-
-    color: rgba(255,255,255,0.65);
-
-    font-size: 12px;
-
-    text-align: center;
-
-}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.15);margin-top:28px;padding-top:18px;color:rgba(255,255,255,0.65);font-size:12px;text-align:center}
 
 /* IMAGE LIGHTBOX */
 
-.lightbox {
+.lightbox{display:none;position:fixed;z-index:2000;inset:0;background:rgba(0,0,0,0.92);align-items:center;justify-content:center;padding:25px}
 
-    display: none;
+.lightbox img{max-width:95%;max-height:90vh;object-fit:contain}
 
-    position: fixed;
+.lightbox-close{position:absolute;top:18px;right:25px;color:white;font-size:38px;background:none;border:0;cursor:pointer}
 
-    z-index: 2000;
+/* TABLET */
 
-    inset: 0;
+@media(max-width:850px){
 
-    background: rgba(0,0,0,0.92);
+.header-inner{min-height:112px}
 
-    align-items: center;
+.logo{width:235px;height:108px}
 
-    justify-content: center;
+.menu-toggle{display:block}
 
-    padding: 25px;
+nav{display:none;position:absolute;top:100%;left:0;width:100%;background:white;padding:20px 5%;box-shadow:0 10px 15px rgba(0,0,0,0.1);flex-direction:column;align-items:stretch;gap:0}
 
-}
+nav.open{display:flex}
 
-.lightbox img {
+nav a{padding:13px 0;border-bottom:1px solid var(--border)}
 
-    max-width: 95%;
+nav .nav-call{text-align:center;margin-top:12px;padding:13px}
 
-    max-height: 90vh;
+.services-grid{grid-template-columns:repeat(2,1fr)}
 
-    object-fit: contain;
+.gallery-grid{grid-template-columns:repeat(3,1fr)}
 
-}
-
-.lightbox-close {
-
-    position: absolute;
-
-    top: 18px;
-
-    right: 25px;
-
-    color: white;
-
-    font-size: 38px;
-
-    background: none;
-
-    border: 0;
-
-    cursor: pointer;
+.about-grid{gap:30px}
 
 }
 
 /* MOBILE */
 
-@media (max-width: 850px) {
+@media(max-width:600px){
 
-    .header-inner {
+.section{padding:65px 0}
 
-        min-height: 112px;
+.header-inner{min-height:100px}
 
-    }
+.logo{width:215px;height:95px}
 
-    .logo {
+.hero{min-height:570px;background-position:58% center}
 
-        width: 235px;
+.hero-content{padding:65px 0}
 
-        height: 108px;
+.hero p{font-size:16px}
 
-    }
+.quick-info-inner{flex-direction:column;gap:14px}
 
-    .menu-toggle {
+.services-grid{grid-template-columns:1fr}
 
-        display: block;
+.about-grid,.contact-grid{grid-template-columns:1fr}
 
-    }
+.about-image{height:310px}
 
-    nav {
+.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}
 
-        display: none;
+.gallery-item{height:165px}
 
-        position: absolute;
+.footer-inner{justify-content:center;text-align:center}
 
-        top: 100%;
+.hero-buttons{flex-direction:column;align-items:flex-start}
 
-        left: 0;
-
-        width: 100%;
-
-        background: white;
-
-        padding: 20px 5%;
-
-        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
-
-        flex-direction: column;
-
-        align-items: stretch;
-
-        gap: 0;
-
-    }
-
-    nav.open {
-
-        display: flex;
-
-    }
-
-    nav a {
-
-        padding: 13px 0;
-
-        border-bottom: 1px solid var(--border);
-
-    }
-
-    nav .nav-call {
-
-        text-align: center;
-
-        margin-top: 12px;
-
-        padding: 13px;
-
-    }
-
-    .services-grid {
-
-        grid-template-columns: repeat(2, 1fr);
-
-    }
-
-    .gallery-grid {
-
-        grid-template-columns: repeat(3, 1fr);
-
-    }
-
-    .about-grid {
-
-        gap: 30px;
-
-    }
-
-}
-
-@media (max-width: 600px) {
-
-    .section {
-
-        padding: 65px 0;
-
-    }
-
-    .header-inner {
-
-        min-height: 100px;
-
-    }
-
-    .logo {
-
-        width: 215px;
-
-        height: 95px;
-
-    }
-
-    .hero {
-
-        min-height: 570px;
-
-        background-position: 58% center;
-
-    }
-
-    .hero-content {
-
-        padding: 65px 0;
-
-    }
-
-    .hero p {
-
-        font-size: 16px;
-
-    }
-
-    .quick-info-inner {
-
-        flex-direction: column;
-
-        gap: 14px;
-
-    }
-
-    .services-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .about-grid,
-
-    .contact-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .about-image {
-
-        height: 310px;
-
-    }
-
-    .gallery-grid {
-
-        grid-template-columns: repeat(2, 1fr);
-
-        gap: 10px;
-
-    }
-
-    .gallery-item {
-
-        height: 165px;
-
-    }
-
-    .footer-inner {
-
-        justify-content: center;
-
-        text-align: center;
-
-    }
-
-    .hero-buttons {
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-    }
-
-    .hero-buttons .button {
-
-        text-align: center;
-
-        min-width: 210px;
-
-    }
+.hero-buttons .button{text-align:center;min-width:210px}
 
 }
 
@@ -1106,33 +280,33 @@ footer {
 
 <header>
 
-    <div class="container header-inner">
+<div class="container header-inner">
 
-        <a href="#home" aria-label="Prime Roofing home">
+<a href="#home" aria-label="Prime Roofing home">
 
-            <img class="logo" src="IMG_0641.png" alt="Prime Roofing and Property Maintenance logo">
+<img class="logo" src="IMG_0641.png" alt="Prime Roofing and Property Maintenance logo">
 
-        </a>
+</a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
 
-        <nav id="mainNav">
+<nav id="mainNav">
 
-            <a href="#home">Home</a>
+<a href="#home">Home</a>
 
-            <a href="#services">Services</a>
+<a href="#services">Services</a>
 
-            <a href="#about">About</a>
+<a href="#about">About</a>
 
-            <a href="#work">Our Work</a>
+<a href="#work">Our Work</a>
 
-            <a href="#contact">Contact</a>
+<a href="#contact">Contact</a>
 
-            <a class="nav-call" href="tel:07709671724">Call Lee</a>
+<a class="nav-call" href="tel:07709671724">Call Lee</a>
 
-        </nav>
+</nav>
 
-    </div>
+</div>
 
 </header>
 
@@ -1140,403 +314,361 @@ footer {
 
 <section class="hero" id="home">
 
-    <div class="container">
+<div class="container">
 
-        <div class="hero-content">
+<div class="hero-content">
 
-            <span class="hero-label">PRIME ROOFING & PROPERTY MAINTENANCE</span>
+<span class="hero-label">PRIME ROOFING & PROPERTY MAINTENANCE</span>
 
-            <h1>Roofing & Property Maintenance Across <strong>Lancashire & Yorkshire</strong></h1>
+<h1>Roofing & Property Maintenance Across <strong>Lancashire & Yorkshire</strong></h1>
 
-            <p>
+<p>From roof repairs and re-roofs to general property maintenance, get in touch with Lee to discuss your requirements.</p>
 
-                From roof repairs and re-roofs to general property maintenance,
+<div class="hero-buttons">
 
-                get in touch with Lee to discuss your requirements.
+<a class="button button-primary" href="tel:07709671724">Call 07709 671724</a>
 
-            </p>
+<a class="button button-outline" href="#contact">Contact Lee for a Free Quote</a>
 
-            <div class="hero-buttons">
+</div>
 
-                <a class="button button-primary" href="tel:07709671724">Call 07709 671724</a>
+</div>
 
-                <a class="button button-outline" href="#contact">Contact Lee for a Free Quote</a>
-
-            </div>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
 <section class="quick-info">
 
-    <div class="container quick-info-inner">
+<div class="container quick-info-inner">
 
-        <div>
+<div>
 
-            <strong>Established 2016</strong>
+<strong>Established 2016</strong>
 
-            <span>Experience you can rely on</span>
+<span>Experience you can rely on</span>
 
-        </div>
+</div>
 
-        <div>
+<div>
 
-            <strong>Roofing & Repairs</strong>
+<strong>Roofing & Repairs</strong>
 
-            <span>From small repairs to re-roofs</span>
+<span>From small repairs to re-roofs</span>
 
-        </div>
+</div>
 
-        <div>
+<div>
 
-            <strong>Lancashire & Yorkshire</strong>
+<strong>Lancashire & Yorkshire</strong>
 
-            <span>Covering the surrounding areas</span>
+<span>Covering the surrounding areas</span>
 
-        </div>
+</div>
 
-    </div>
+</div>
 
 </section>
 
 <section class="section services-section" id="services">
 
-    <div class="container">
+<div class="container">
 
-        <div class="section-heading">
+<div class="section-heading">
 
-            <span>What We Do</span>
+<span>What We Do</span>
 
-            <h2>Our Services</h2>
+<h2>Our Services</h2>
 
-            <p>
+<p>A range of roofing and property maintenance services to help keep your property in good condition.</p>
 
-                A range of roofing and property maintenance services
+</div>
 
-                to help keep your property in good condition.
+<div class="services-grid">
 
-            </p>
+<div class="service-card">
 
-        </div>
+<div class="service-icon">⌂</div>
 
-        <div class="services-grid">
+<h3>Re-Roofs</h3>
 
-            <div class="service-card">
+<p>Roof replacements and re-roofing work for your property.</p>
 
-                <div class="service-icon">⌂</div>
+</div>
 
-                <h3>Re-Roofs</h3>
+<div class="service-card">
 
-                <p>Roof replacements and re-roofing work for your property.</p>
+<div class="service-icon">🔨</div>
 
-            </div>
+<h3>Roof Repairs</h3>
 
-            <div class="service-card">
+<p>Small and larger repairs, from broken slates to lead work.</p>
 
-                <div class="service-icon">🔨</div>
+</div>
 
-                <h3>Roof Repairs</h3>
+<div class="service-card">
 
-                <p>Small and larger repairs, from broken slates to lead work.</p>
+<div class="service-icon">◈</div>
 
-            </div>
+<h3>Slate & Tile Repairs</h3>
 
-            <div class="service-card">
+<p>Repairs and replacement of damaged roof slates and tiles.</p>
 
-                <div class="service-icon">◈</div>
+</div>
 
-                <h3>Slate & Tile Repairs</h3>
+<div class="service-card">
 
-                <p>Repairs and replacement of damaged roof slates and tiles.</p>
+<div class="service-icon">▤</div>
 
-            </div>
+<h3>Gutters & Dry Systems</h3>
 
-            <div class="service-card">
+<p>Gutter work, dry ridge kits and dry verge installations.</p>
 
-                <div class="service-icon">▤</div>
+</div>
 
-                <h3>Gutters & Dry Systems</h3>
+<div class="service-card">
 
-                <p>Gutter work, dry ridge kits and dry verge installations.</p>
+<div class="service-icon">▲</div>
 
-            </div>
+<h3>Chimney Work</h3>
 
-            <div class="service-card">
+<p>Chimney repairs, removals and associated roofing work.</p>
 
-                <div class="service-icon">▲</div>
+</div>
 
-                <h3>Chimney Work</h3>
+<div class="service-card">
 
-                <p>Chimney repairs, removals and associated roofing work.</p>
+<div class="service-icon">⌁</div>
 
-            </div>
+<h3>Lead Work</h3>
 
-            <div class="service-card">
+<p>Leadwork repairs and roofing details.</p>
 
-                <div class="service-icon">⌁</div>
+</div>
 
-                <h3>Lead Work</h3>
+<div class="service-card">
 
-                <p>Leadwork repairs and roofing details.</p>
+<div class="service-icon">✧</div>
 
-            </div>
+<h3>Roof Cleaning</h3>
 
-            <div class="service-card">
+<p>Roof cleaning and general exterior maintenance.</p>
 
-                <div class="service-icon">✧</div>
+</div>
 
-                <h3>Roof Cleaning</h3>
+<div class="service-card">
 
-                <p>Roof cleaning and general exterior maintenance.</p>
+<div class="service-icon">▦</div>
 
-            </div>
+<h3>Jetwashing & Pointing</h3>
 
-            <div class="service-card">
+<p>Jetwashing, pointing and exterior cleaning work.</p>
 
-                <div class="service-icon">▦</div>
+</div>
 
-                <h3>Jetwashing & Pointing</h3>
+<div class="service-card">
 
-                <p>Jetwashing, pointing and exterior cleaning work.</p>
+<div class="service-icon">◆</div>
 
-            </div>
+<h3>Property Maintenance</h3>
 
-            <div class="service-card">
+<p>Flagging, artificial grass and internal or external painting.</p>
 
-                <div class="service-icon">◆</div>
+</div>
 
-                <h3>Property Maintenance</h3>
+</div>
 
-                <p>Flagging, artificial grass and internal or external painting.</p>
-
-            </div>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
 <section class="section" id="about">
 
-    <div class="container about-grid">
+<div class="container about-grid">
 
-        <div>
+<div>
 
-            <img class="about-image" src="IMG_0734.jpeg" alt="Prime Roofing property maintenance work">
+<img class="about-image" src="IMG_0734.jpeg" alt="Prime Roofing property maintenance work">
 
-        </div>
+</div>
 
-        <div class="about-text">
+<div class="about-text">
 
-            <span>About Prime Roofing</span>
+<span>About Prime Roofing</span>
 
-            <h2>Roofing & Property Maintenance</h2>
+<h2>Roofing & Property Maintenance</h2>
 
-            <p>
+<p>Prime Roofing & Property Maintenance provides roofing and general property maintenance services across Lancashire and Yorkshire.</p>
 
-                Prime Roofing & Property Maintenance provides roofing
+<p>Whether you need a small roof repair, a new roof or help with other property maintenance, get in touch to discuss the work you need doing.</p>
 
-                and general property maintenance services across
+<ul class="about-points">
 
-                Lancashire and Yorkshire.
+<li>Established 2016</li>
 
-            </p>
+<li>Small repairs and larger roofing projects</li>
 
-            <p>
+<li>Roofing and property maintenance</li>
 
-                Whether you need a small roof repair, a new roof or
+<li>Free quotes available</li>
 
-                help with other property maintenance, get in touch
+</ul>
 
-                to discuss the work you need doing.
+<a class="button button-primary" href="#contact">Contact Lee</a>
 
-            </p>
+</div>
 
-            <ul class="about-points">
-
-                <li>Established 2016</li>
-
-                <li>Small repairs and larger roofing projects</li>
-
-                <li>Roofing and property maintenance</li>
-
-                <li>Free quotes available</li>
-
-            </ul>
-
-            <a class="button button-primary" href="#contact">Contact Lee</a>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
 <section class="section gallery-section" id="work">
 
-    <div class="container">
+<div class="container">
 
-        <div class="section-heading">
+<div class="section-heading">
 
-            <span>Recent Projects</span>
+<span>Recent Projects</span>
 
-            <h2>Our Work</h2>
+<h2>Our Work</h2>
 
-            <p>
+<p>A selection of roofing and property maintenance work. Tap a photo to view it larger.</p>
 
-                A selection of roofing and property maintenance work.
+</div>
 
-                Tap a photo to view it larger.
+<div class="gallery-grid">
 
-            </p>
+<div class="gallery-item"><img src="IMG_0103.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-        </div>
+<div class="gallery-item"><img src="IMG_0104.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-        <div class="gallery-grid">
+<div class="gallery-item"><img src="IMG_0105.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0103.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_0316.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0104.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_0327.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0105.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_0496.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0316.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_0548.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0327.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_1151.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0496.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_1153.png" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_0548.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3185.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_1151.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3219.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_1153.png" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3232.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3185.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3304.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3219.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3511.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3232.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3713.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3304.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3721.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3511.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3724.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3713.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3753.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3721.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3856.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3724.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3862.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3753.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_3882.png" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3856.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_4506.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3862.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_4512.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_3882.png" alt="Roofing work photo" loading="lazy"></div>
+<div class="gallery-item"><img src="IMG_4515.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-            <div class="gallery-item"><img src="IMG_4506.jpeg" alt="Roofing work photo" loading="lazy"></div>
+</div>
 
-            <div class="gallery-item"><img src="IMG_4512.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<p class="gallery-note">For more information about any of our work, contact Lee for a free quote.</p>
 
-            <div class="gallery-item"><img src="IMG_4515.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-        </div>
-
-        <p class="gallery-note">For more information about any of our work, contact Lee for a free quote.</p>
-
-    </div>
+</div>
 
 </section>
 
 <section class="cta">
 
-    <div class="container">
+<div class="container">
 
-        <h2>Need Roofing or Property Maintenance?</h2>
+<h2>Need Roofing or Property Maintenance?</h2>
 
-        <p>Contact Lee to discuss your job and arrange a free quote.</p>
+<p>Contact Lee to discuss your job and arrange a free quote.</p>
 
-        <a class="button" href="tel:07709671724">Call 07709 671724</a>
+<a class="button" href="tel:07709671724">Call 07709 671724</a>
 
-    </div>
+</div>
 
 </section>
 
 <section class="section" id="contact">
 
-    <div class="container">
+<div class="container">
 
-        <div class="section-heading">
+<div class="section-heading">
 
-            <span>Get In Touch</span>
+<span>Get In Touch</span>
 
-            <h2>Contact Prime Roofing</h2>
+<h2>Contact Prime Roofing</h2>
 
-            <p>For enquiries, roofing work and property maintenance, contact Lee directly.</p>
+<p>For enquiries, roofing work and property maintenance, contact Lee directly.</p>
 
-        </div>
+</div>
 
-        <div class="contact-grid">
+<div class="contact-grid">
 
-            <div class="contact-card">
+<div class="contact-card">
 
-                <h3>Contact Details</h3>
+<h3>Contact Details</h3>
 
-                <div class="contact-line">
+<div class="contact-line">
 
-                    <span>Telephone</span>
+<span>Telephone</span>
 
-                    <a href="tel:07709671724">07709 671724</a>
+<a href="tel:07709671724">07709 671724</a>
 
-                </div>
+</div>
 
-                <div class="contact-line">
+<div class="contact-line">
 
-                    <span>Email</span>
+<span>Email</span>
 
-                    <a href="mailto:primeroofersmaintenance@gmail.com">primeroofersmaintenance@gmail.com</a>
+<a href="mailto:primeroofersmaintenance@gmail.com">primeroofersmaintenance@gmail.com</a>
 
-                </div>
+</div>
 
-                <div class="contact-line">
+<div class="contact-line">
 
-                    <span>Coverage</span>
+<span>Coverage</span>
 
-                    <strong>Lancashire & Yorkshire</strong>
+<strong>Lancashire & Yorkshire</strong>
 
-                </div>
+</div>
 
-            </div>
+</div>
 
-            <div class="contact-card">
+<div class="contact-card">
 
-                <h3>Contact Lee for a Free Quote</h3>
+<h3>Contact Lee for a Free Quote</h3>
 
-                <p>
+<p>Have a roofing job or property maintenance work that needs looking at? Give Lee a call to discuss what you need.</p>
 
-                    Have a roofing job or property maintenance work
+<br>
 
-                    that needs looking at? Give Lee a call to discuss
+<a class="button button-primary" href="tel:07709671724">Call Lee Now</a>
 
-                    what you need.
+</div>
 
-                </p>
+</div>
 
-                <br>
-
-                <a class="button button-primary" href="tel:07709671724">Call Lee Now</a>
-
-            </div>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
@@ -1544,39 +676,39 @@ footer {
 
 <footer>
 
-    <div class="container">
+<div class="container">
 
-        <div class="footer-inner">
+<div class="footer-inner">
 
-            <img class="footer-logo" src="IMG_0641.png" alt="Prime Roofing logo">
+<img class="footer-logo" src="IMG_0641.png" alt="Prime Roofing logo">
 
-            <div class="footer-details">
+<div class="footer-details">
 
-                <strong>Prime Roofing & Property Maintenance</strong>
+<strong>Prime Roofing & Property Maintenance</strong>
 
-                <p>Roofing and property maintenance across Lancashire & Yorkshire.</p>
+<p>Roofing and property maintenance across Lancashire & Yorkshire.</p>
 
-                <p>Telephone: 07709 671724</p>
+<p>Telephone: 07709 671724</p>
 
-            </div>
+</div>
 
-        </div>
+</div>
 
-        <div class="footer-bottom">
+<div class="footer-bottom">
 
-            © <span id="year"></span> Prime Roofing & Property Maintenance. All rights reserved.
+© <span id="year"></span> Prime Roofing & Property Maintenance. All rights reserved.
 
-        </div>
+</div>
 
-    </div>
+</div>
 
 </footer>
 
 <div class="lightbox" id="lightbox">
 
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+<button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
 
-    <img id="lightboxImage" src="" alt="Enlarged roofing work photo">
+<img id="lightboxImage" src="" alt="Enlarged roofing work photo">
 
 </div>
 
@@ -1586,19 +718,19 @@ const menuToggle = document.getElementById("menuToggle");
 
 const mainNav = document.getElementById("mainNav");
 
-menuToggle.addEventListener("click", function () {
+menuToggle.addEventListener("click", function() {
 
-    mainNav.classList.toggle("open");
+mainNav.classList.toggle("open");
 
 });
 
 document.querySelectorAll("#mainNav a").forEach(function(link) {
 
-    link.addEventListener("click", function() {
+link.addEventListener("click", function() {
 
-        mainNav.classList.remove("open");
+mainNav.classList.remove("open");
 
-    });
+});
 
 });
 
@@ -1610,29 +742,29 @@ const lightboxImage = document.getElementById("lightboxImage");
 
 document.querySelectorAll(".gallery-item img").forEach(function(img) {
 
-    img.addEventListener("click", function() {
+img.addEventListener("click", function() {
 
-        lightboxImage.src = img.src;
+lightboxImage.src = img.src;
 
-        lightbox.style.display = "flex";
+lightbox.style.display = "flex";
 
-    });
+});
 
 });
 
 document.getElementById("lightboxClose").addEventListener("click", function() {
 
-    lightbox.style.display = "none";
+lightbox.style.display = "none";
 
 });
 
 lightbox.addEventListener("click", function(event) {
 
-    if (event.target === lightbox) {
+if (event.target === lightbox) {
 
-        lightbox.style.display = "none";
+lightbox.style.display = "none";
 
-    }
+}
 
 });
 
