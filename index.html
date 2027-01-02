@@ -558,45 +558,63 @@ nav .nav-call{text-align:center;margin-top:12px;padding:13px}
     display: block;
   }
 </style>
-<div class="gallery-item"><img src="IMG_0327.jpeg" alt="Roofing work photo" loading="lazy"></div>
 
-<div class="gallery-item"><img src="IMG_0496.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<style>
+  .custom-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
 
-<div class="gallery-item"><img src="IMG_0548.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  .custom-photo-grid .gallery-item {
+    width: 100%;
+    margin: 0;
+  }
 
-<div class="gallery-item"><img src="IMG_1151.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  .custom-photo-grid .gallery-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+  }
 
-<div class="gallery-item"><img src="IMG_1153.png" alt="Roofing work photo" loading="lazy"></div>
+  @media (min-width: 768px) {
+    .custom-photo-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .custom-photo-grid .gallery-item img {
+      height: 220px;
+    }
+  }
+</style>
 
-<div class="gallery-item"><img src="IMG_3185.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3219.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3232.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3304.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3511.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3713.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3721.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3724.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3753.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3856.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3862.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_3882.png" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_4506.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_4512.jpeg" alt="Roofing work photo" loading="lazy"></div>
-
-<div class="gallery-item"><img src="IMG_4515.jpeg" alt="Roofing work photo" loading="lazy"></div>
+<div class="custom-photo-grid">
+  <div class="gallery-item"><img src="IMG_0327.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_0496.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_0548.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_1151.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_1153.png" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3185.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3219.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3232.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3304.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3511.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3713.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3721.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3724.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3753.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3856.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3862.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_3882.png" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_4506.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_4512.jpeg" alt="Roofing work photo" loading="lazy"></div>
+  <div class="gallery-item"><img src="IMG_4515.jpeg" alt="Roofing work photo" loading="lazy"></div>
+</div>
 
 </div>
 
